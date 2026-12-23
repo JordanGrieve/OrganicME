@@ -15,4 +15,5 @@ HTML, CSS, Bootstrap 4 and jQuery.
 
 Download the repo and open `index.html` in a browser. There's nothing to install.
 The Contact link opens `contact.php`, which needs a PHP server. Without one you'll see its
-source code, so open `contact1.html` instead.
+source code, so open `contact1.html` to see
+the page. Its form won't send, and a few scraps of code show below it.
